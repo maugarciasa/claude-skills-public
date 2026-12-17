@@ -3,7 +3,7 @@
  "libraries": [
   {
    "name": "motionpro",
-   "path": "C:/Users/Mau/.editor-video/motion-pro/biblioteca/efeitos",
+   "path": "C:/Users/SEU_USUARIO/.editor-video/motion-pro/biblioteca/efeitos",
    "tier": "main",
    "files": 102,
    "catalog": false
@@ -13,7 +13,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\brilho\\brilho-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\brilho\\brilho-1.wav",
    "folder": "brilho",
    "name": "brilho-1",
    "role": "misc",
@@ -44,7 +44,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\brilho\\brilho-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\brilho\\brilho-2.wav",
    "folder": "brilho",
    "name": "brilho-2",
    "role": "misc",
@@ -76,7 +76,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\brilho\\brilho-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\brilho\\brilho-3.wav",
    "folder": "brilho",
    "name": "brilho-3",
    "role": "misc",
@@ -108,7 +108,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\brilho\\brilho-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\brilho\\brilho-4.wav",
    "folder": "brilho",
    "name": "brilho-4",
    "role": "misc",
@@ -139,7 +139,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\caneta\\caneta-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\caneta\\caneta-1.wav",
    "folder": "caneta",
    "name": "caneta-1",
    "role": "misc",
@@ -169,7 +169,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\caneta\\caneta-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\caneta\\caneta-2.wav",
    "folder": "caneta",
    "name": "caneta-2",
    "role": "misc",
@@ -199,7 +199,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\caneta\\caneta-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\caneta\\caneta-3.wav",
    "folder": "caneta",
    "name": "caneta-3",
    "role": "misc",
@@ -229,7 +229,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\certo\\certo-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\certo\\certo-1.wav",
    "folder": "certo",
    "name": "certo-1",
    "role": "misc",
@@ -260,7 +260,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\certo\\certo-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\certo\\certo-2.wav",
    "folder": "certo",
    "name": "certo-2",
    "role": "misc",
@@ -291,7 +291,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\certo\\certo-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\certo\\certo-3.wav",
    "folder": "certo",
    "name": "certo-3",
    "role": "misc",
@@ -322,7 +322,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\certo\\certo-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\certo\\certo-4.wav",
    "folder": "certo",
    "name": "certo-4",
    "role": "misc",
@@ -353,7 +353,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\clique\\clique-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\clique\\clique-1.wav",
    "folder": "clique",
    "name": "clique-1",
    "role": "misc",
@@ -385,7 +385,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\clique\\clique-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\clique\\clique-2.wav",
    "folder": "clique",
    "name": "clique-2",
    "role": "misc",
@@ -416,7 +416,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\clique\\clique-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\clique\\clique-3.wav",
    "folder": "clique",
    "name": "clique-3",
    "role": "misc",
@@ -448,7 +448,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\digitacao\\digitacao-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\digitacao\\digitacao-1.wav",
    "folder": "digitacao",
    "name": "digitacao-1",
    "role": "data",
@@ -482,7 +482,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\digitacao\\digitacao-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\digitacao\\digitacao-2.wav",
    "folder": "digitacao",
    "name": "digitacao-2",
    "role": "data",
@@ -516,7 +516,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\digitacao\\digitacao-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\digitacao\\digitacao-3.wav",
    "folder": "digitacao",
    "name": "digitacao-3",
    "role": "data",
@@ -551,7 +551,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\digitacao\\digitacao-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\digitacao\\digitacao-4.wav",
    "folder": "digitacao",
    "name": "digitacao-4",
    "role": "data",
@@ -584,7 +584,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\ding\\ding-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\ding\\ding-1.wav",
    "folder": "ding",
    "name": "ding-1",
    "role": "ui",
@@ -620,7 +620,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\ding\\ding-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\ding\\ding-2.wav",
    "folder": "ding",
    "name": "ding-2",
    "role": "ui",
@@ -655,7 +655,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\ding\\ding-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\ding\\ding-3.wav",
    "folder": "ding",
    "name": "ding-3",
    "role": "ui",
@@ -690,7 +690,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\ding\\ding-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\ding\\ding-4.wav",
    "folder": "ding",
    "name": "ding-4",
    "role": "ui",
@@ -726,7 +726,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-caixa\\dinheiro-caixa-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-caixa\\dinheiro-caixa-1.wav",
    "folder": "dinheiro-caixa",
    "name": "dinheiro-caixa-1",
    "role": "misc",
@@ -758,7 +758,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-caixa\\dinheiro-caixa-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-caixa\\dinheiro-caixa-2.wav",
    "folder": "dinheiro-caixa",
    "name": "dinheiro-caixa-2",
    "role": "misc",
@@ -789,7 +789,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-caixa\\dinheiro-caixa-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-caixa\\dinheiro-caixa-3.wav",
    "folder": "dinheiro-caixa",
    "name": "dinheiro-caixa-3",
    "role": "misc",
@@ -821,7 +821,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-caixa\\dinheiro-caixa-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-caixa\\dinheiro-caixa-4.wav",
    "folder": "dinheiro-caixa",
    "name": "dinheiro-caixa-4",
    "role": "misc",
@@ -853,7 +853,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-chaching\\dinheiro-chaching-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\dinheiro-chaching\\dinheiro-chaching-1.wav",
    "folder": "dinheiro-chaching",
    "name": "dinheiro-chaching-1",
    "role": "misc",
@@ -884,7 +884,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-hm\\duvida-hm-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-hm\\duvida-hm-1.wav",
    "folder": "duvida-hm",
    "name": "duvida-hm-1",
    "role": "misc",
@@ -914,7 +914,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-hm\\duvida-hm-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-hm\\duvida-hm-2.wav",
    "folder": "duvida-hm",
    "name": "duvida-hm-2",
    "role": "misc",
@@ -945,7 +945,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-hm\\duvida-hm-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-hm\\duvida-hm-3.wav",
    "folder": "duvida-hm",
    "name": "duvida-hm-3",
    "role": "misc",
@@ -977,7 +977,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-hm\\duvida-hm-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-hm\\duvida-hm-4.wav",
    "folder": "duvida-hm",
    "name": "duvida-hm-4",
    "role": "misc",
@@ -1008,7 +1008,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-huh\\duvida-huh-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-huh\\duvida-huh-1.wav",
    "folder": "duvida-huh",
    "name": "duvida-huh-1",
    "role": "misc",
@@ -1038,7 +1038,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-huh\\duvida-huh-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-huh\\duvida-huh-2.wav",
    "folder": "duvida-huh",
    "name": "duvida-huh-2",
    "role": "misc",
@@ -1068,7 +1068,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-huh\\duvida-huh-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\duvida-huh\\duvida-huh-3.wav",
    "folder": "duvida-huh",
    "name": "duvida-huh-3",
    "role": "misc",
@@ -1098,7 +1098,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\erro-leve\\erro-leve-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\erro-leve\\erro-leve-1.wav",
    "folder": "erro-leve",
    "name": "erro-leve-1",
    "role": "misc",
@@ -1129,7 +1129,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\erro-leve\\erro-leve-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\erro-leve\\erro-leve-2.wav",
    "folder": "erro-leve",
    "name": "erro-leve-2",
    "role": "misc",
@@ -1159,7 +1159,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\erro-leve\\erro-leve-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\erro-leve\\erro-leve-3.wav",
    "folder": "erro-leve",
    "name": "erro-leve-3",
    "role": "misc",
@@ -1192,7 +1192,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\erro-leve\\erro-leve-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\erro-leve\\erro-leve-4.wav",
    "folder": "erro-leve",
    "name": "erro-leve-4",
    "role": "misc",
@@ -1224,7 +1224,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\foto\\foto-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\foto\\foto-1.wav",
    "folder": "foto",
    "name": "foto-1",
    "role": "misc",
@@ -1256,7 +1256,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\foto\\foto-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\foto\\foto-2.wav",
    "folder": "foto",
    "name": "foto-2",
    "role": "misc",
@@ -1287,7 +1287,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\foto\\foto-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\foto\\foto-3.wav",
    "folder": "foto",
    "name": "foto-3",
    "role": "misc",
@@ -1318,7 +1318,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\foto\\foto-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\foto\\foto-4.wav",
    "folder": "foto",
    "name": "foto-4",
    "role": "misc",
@@ -1350,7 +1350,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\giz\\giz-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\giz\\giz-1.wav",
    "folder": "giz",
    "name": "giz-1",
    "role": "misc",
@@ -1381,7 +1381,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\giz\\giz-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\giz\\giz-2.wav",
    "folder": "giz",
    "name": "giz-2",
    "role": "misc",
@@ -1412,7 +1412,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\giz\\giz-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\giz\\giz-3.wav",
    "folder": "giz",
    "name": "giz-3",
    "role": "misc",
@@ -1442,7 +1442,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\giz\\giz-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\giz\\giz-4.wav",
    "folder": "giz",
    "name": "giz-4",
    "role": "misc",
@@ -1474,7 +1474,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\glitch\\glitch-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\glitch\\glitch-1.wav",
    "folder": "glitch",
    "name": "glitch-1",
    "role": "glitch",
@@ -1509,7 +1509,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\glitch\\glitch-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\glitch\\glitch-2.wav",
    "folder": "glitch",
    "name": "glitch-2",
    "role": "glitch",
@@ -1544,7 +1544,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\glitch\\glitch-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\glitch\\glitch-3.wav",
    "folder": "glitch",
    "name": "glitch-3",
    "role": "glitch",
@@ -1579,7 +1579,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\glitch\\glitch-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\glitch\\glitch-4.wav",
    "folder": "glitch",
    "name": "glitch-4",
    "role": "glitch",
@@ -1614,7 +1614,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\impacto\\impacto-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\impacto\\impacto-1.wav",
    "folder": "impacto",
    "name": "impacto-1",
    "role": "hit",
@@ -1648,7 +1648,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\impacto\\impacto-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\impacto\\impacto-2.wav",
    "folder": "impacto",
    "name": "impacto-2",
    "role": "hit",
@@ -1682,7 +1682,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\impacto\\impacto-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\impacto\\impacto-3.wav",
    "folder": "impacto",
    "name": "impacto-3",
    "role": "hit",
@@ -1716,7 +1716,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\impacto\\impacto-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\impacto\\impacto-4.wav",
    "folder": "impacto",
    "name": "impacto-4",
    "role": "hit",
@@ -1750,7 +1750,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\lapis\\lapis-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\lapis\\lapis-1.wav",
    "folder": "lapis",
    "name": "lapis-1",
    "role": "misc",
@@ -1780,7 +1780,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\lapis\\lapis-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\lapis\\lapis-2.wav",
    "folder": "lapis",
    "name": "lapis-2",
    "role": "misc",
@@ -1811,7 +1811,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\lapis\\lapis-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\lapis\\lapis-3.wav",
    "folder": "lapis",
    "name": "lapis-3",
    "role": "misc",
@@ -1841,7 +1841,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\lapis\\lapis-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\lapis\\lapis-4.wav",
    "folder": "lapis",
    "name": "lapis-4",
    "role": "misc",
@@ -1872,7 +1872,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\mensagem\\mensagem-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\mensagem\\mensagem-1.wav",
    "folder": "mensagem",
    "name": "mensagem-1",
    "role": "misc",
@@ -1904,7 +1904,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\mensagem\\mensagem-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\mensagem\\mensagem-2.wav",
    "folder": "mensagem",
    "name": "mensagem-2",
    "role": "misc",
@@ -1934,7 +1934,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\mensagem\\mensagem-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\mensagem\\mensagem-3.wav",
    "folder": "mensagem",
    "name": "mensagem-3",
    "role": "misc",
@@ -1966,7 +1966,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\notificacao\\notificacao-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\notificacao\\notificacao-1.wav",
    "folder": "notificacao",
    "name": "notificacao-1",
    "role": "misc",
@@ -1997,7 +1997,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\notificacao\\notificacao-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\notificacao\\notificacao-2.wav",
    "folder": "notificacao",
    "name": "notificacao-2",
    "role": "misc",
@@ -2029,7 +2029,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\notificacao\\notificacao-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\notificacao\\notificacao-3.wav",
    "folder": "notificacao",
    "name": "notificacao-3",
    "role": "misc",
@@ -2060,7 +2060,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\notificacao\\notificacao-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\notificacao\\notificacao-4.wav",
    "folder": "notificacao",
    "name": "notificacao-4",
    "role": "misc",
@@ -2092,7 +2092,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-boca\\pop-boca-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-boca\\pop-boca-1.wav",
    "folder": "pop-boca",
    "name": "pop-boca-1",
    "role": "ui",
@@ -2128,7 +2128,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-boca\\pop-boca-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-boca\\pop-boca-2.wav",
    "folder": "pop-boca",
    "name": "pop-boca-2",
    "role": "ui",
@@ -2164,7 +2164,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-boca\\pop-boca-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-boca\\pop-boca-3.wav",
    "folder": "pop-boca",
    "name": "pop-boca-3",
    "role": "ui",
@@ -2200,7 +2200,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-boca\\pop-boca-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-boca\\pop-boca-4.wav",
    "folder": "pop-boca",
    "name": "pop-boca-4",
    "role": "ui",
@@ -2236,7 +2236,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-bolha\\pop-bolha-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-bolha\\pop-bolha-1.wav",
    "folder": "pop-bolha",
    "name": "pop-bolha-1",
    "role": "ui",
@@ -2272,7 +2272,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-bolha\\pop-bolha-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-bolha\\pop-bolha-2.wav",
    "folder": "pop-bolha",
    "name": "pop-bolha-2",
    "role": "ui",
@@ -2307,7 +2307,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-bolha\\pop-bolha-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-bolha\\pop-bolha-3.wav",
    "folder": "pop-bolha",
    "name": "pop-bolha-3",
    "role": "ui",
@@ -2343,7 +2343,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-rolha\\pop-rolha-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-rolha\\pop-rolha-1.wav",
    "folder": "pop-rolha",
    "name": "pop-rolha-1",
    "role": "ui",
@@ -2379,7 +2379,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-rolha\\pop-rolha-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-rolha\\pop-rolha-2.wav",
    "folder": "pop-rolha",
    "name": "pop-rolha-2",
    "role": "ui",
@@ -2413,7 +2413,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-rolha\\pop-rolha-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-rolha\\pop-rolha-3.wav",
    "folder": "pop-rolha",
    "name": "pop-rolha-3",
    "role": "ui",
@@ -2449,7 +2449,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-rolha\\pop-rolha-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-rolha\\pop-rolha-4.wav",
    "folder": "pop-rolha",
    "name": "pop-rolha-4",
    "role": "ui",
@@ -2485,7 +2485,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-ui\\pop-ui-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-ui\\pop-ui-1.wav",
    "folder": "pop-ui",
    "name": "pop-ui-1",
    "role": "ui",
@@ -2520,7 +2520,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-ui\\pop-ui-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-ui\\pop-ui-2.wav",
    "folder": "pop-ui",
    "name": "pop-ui-2",
    "role": "ui",
@@ -2556,7 +2556,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-ui\\pop-ui-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-ui\\pop-ui-3.wav",
    "folder": "pop-ui",
    "name": "pop-ui-3",
    "role": "ui",
@@ -2592,7 +2592,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-ui\\pop-ui-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\pop-ui\\pop-ui-4.wav",
    "folder": "pop-ui",
    "name": "pop-ui-4",
    "role": "ui",
@@ -2628,7 +2628,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\relogio\\relogio-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\relogio\\relogio-2.wav",
    "folder": "relogio",
    "name": "relogio-2",
    "role": "misc",
@@ -2659,7 +2659,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\relogio\\relogio-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\relogio\\relogio-3.wav",
    "folder": "relogio",
    "name": "relogio-3",
    "role": "misc",
@@ -2691,7 +2691,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\relogio\\relogio-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\relogio\\relogio-4.wav",
    "folder": "relogio",
    "name": "relogio-4",
    "role": "misc",
@@ -2723,7 +2723,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\riser\\riser-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\riser\\riser-1.wav",
    "folder": "riser",
    "name": "riser-1",
    "role": "riser",
@@ -2756,7 +2756,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\riser\\riser-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\riser\\riser-2.wav",
    "folder": "riser",
    "name": "riser-2",
    "role": "riser",
@@ -2789,7 +2789,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\riser\\riser-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\riser\\riser-3.wav",
    "folder": "riser",
    "name": "riser-3",
    "role": "riser",
@@ -2821,7 +2821,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\riser\\riser-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\riser\\riser-4.wav",
    "folder": "riser",
    "name": "riser-4",
    "role": "riser",
@@ -2853,7 +2853,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\swish\\swish-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\swish\\swish-1.wav",
    "folder": "swish",
    "name": "swish-1",
    "role": "whoosh",
@@ -2885,7 +2885,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\swish\\swish-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\swish\\swish-2.wav",
    "folder": "swish",
    "name": "swish-2",
    "role": "whoosh",
@@ -2918,7 +2918,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\swish\\swish-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\swish\\swish-3.wav",
    "folder": "swish",
    "name": "swish-3",
    "role": "whoosh",
@@ -2952,7 +2952,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\swish\\swish-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\swish\\swish-4.wav",
    "folder": "swish",
    "name": "swish-4",
    "role": "whoosh",
@@ -2985,7 +2985,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\timer\\timer-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\timer\\timer-1.wav",
    "folder": "timer",
    "name": "timer-1",
    "role": "misc",
@@ -3016,7 +3016,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\timer\\timer-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\timer\\timer-2.wav",
    "folder": "timer",
    "name": "timer-2",
    "role": "misc",
@@ -3048,7 +3048,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\timer\\timer-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\timer\\timer-3.wav",
    "folder": "timer",
    "name": "timer-3",
    "role": "misc",
@@ -3079,7 +3079,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\titulo-swoosh\\titulo-swoosh-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\titulo-swoosh\\titulo-swoosh-1.wav",
    "folder": "titulo-swoosh",
    "name": "titulo-swoosh-1",
    "role": "whoosh",
@@ -3112,7 +3112,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\titulo-swoosh\\titulo-swoosh-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\titulo-swoosh\\titulo-swoosh-2.wav",
    "folder": "titulo-swoosh",
    "name": "titulo-swoosh-2",
    "role": "whoosh",
@@ -3146,7 +3146,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\titulo-swoosh\\titulo-swoosh-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\titulo-swoosh\\titulo-swoosh-3.wav",
    "folder": "titulo-swoosh",
    "name": "titulo-swoosh-3",
    "role": "whoosh",
@@ -3179,7 +3179,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\titulo-swoosh\\titulo-swoosh-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\titulo-swoosh\\titulo-swoosh-4.wav",
    "folder": "titulo-swoosh",
    "name": "titulo-swoosh-4",
    "role": "whoosh",
@@ -3212,7 +3212,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\whoosh\\whoosh-1.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\whoosh\\whoosh-1.wav",
    "folder": "whoosh",
    "name": "whoosh-1",
    "role": "whoosh",
@@ -3246,7 +3246,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\whoosh\\whoosh-2.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\whoosh\\whoosh-2.wav",
    "folder": "whoosh",
    "name": "whoosh-2",
    "role": "whoosh",
@@ -3280,7 +3280,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\whoosh\\whoosh-3.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\whoosh\\whoosh-3.wav",
    "folder": "whoosh",
    "name": "whoosh-3",
    "role": "whoosh",
@@ -3313,7 +3313,7 @@
   {
    "library": "motionpro",
    "tier": "main",
-   "path": "C:\\Users\\Mau\\.editor-video\\motion-pro\\biblioteca\\efeitos\\whoosh\\whoosh-4.wav",
+   "path": "C:\\Users\\SEU_USUARIO\\.editor-video\\motion-pro\\biblioteca\\efeitos\\whoosh\\whoosh-4.wav",
    "folder": "whoosh",
    "name": "whoosh-4",
    "role": "whoosh",

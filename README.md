@@ -255,7 +255,7 @@ Postgres e Supabase.
 
 As skills `ponytail*` estão aqui só como espelho de referência: no Claude Code elas vêm do plugin `ponytail@ponytail`, e não se cria junction para elas. `browser-harness` também fica só como espelho: o CLI dela está abandonado. Os instaladores pulam as duas. `caveman` e o ciclo `superpowers` carregam daqui, pelos instaladores.
 
-Não espelhadas de propósito: `nallon-marketing` (repositório próprio, `maugarciasa/nallon-marketing`, clonado em `C:\dev\marketing`, com vídeos e marcas), `chrome-extensions` (fica sem atalho em `~/.claude/skills`) e `synced` (controle interno do app).
+Não espelhadas de propósito: `chrome-extensions` (fica sem atalho em `~/.claude/skills`) e `synced` (controle interno do app).
 
 ## Configuração (`config/`)
 
