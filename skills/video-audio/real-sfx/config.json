@@ -1,0 +1,17 @@
+{
+  "libraries": [
+    {
+      "name": "motionpro",
+      "path": "C:/Users/Mau/.editor-video/motion-pro/biblioteca/efeitos",
+      "tier": "main"
+    }
+  ],
+  "uisfx": {
+    "path": "vendor/node_modules/uisfx",
+    "default_pack": "studio"
+  },
+  "skip_dir_names": [
+    "_mister horse previews"
+  ],
+  "index_path": "library_index.json"
+}

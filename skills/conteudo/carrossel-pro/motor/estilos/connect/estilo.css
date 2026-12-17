@@ -1,0 +1,102 @@
+/* CONNECT: modelo @spotdesignn nas cores da Connect. Off-white com quadriculado fraco, Sora gigante com
+   contraste de peso (leve cinza + preto pesado), malha de grafeno da marca, anotação à mão, foto impressa invadindo a borda, faixa preta no fecho. */
+:root { --papel: #F7F8FA; --tinta: #181A20; --grafite: #343941; --cinza: #9299A3; --cinza2: #54575E; --azul: #1645C5;
+  --prata: #181A20; --branco: #F7F8FA;
+  --mx: 84px; --topo: 170px; --base: 150px; --gap: 34px; }
+html, body { background: var(--papel); }
+#root { font-family: "Sora", sans-serif; color: var(--tinta); }
+
+/* papel: concreto claro desgastado (textura em assets/fundo.jpg) */
+.fundo { background: var(--papel) url("assets/fundo.jpg") center / cover no-repeat; }
+.fundo::after { content: ""; position: absolute; inset: 0; background: rgba(247,248,250,.5); }
+
+/* moldura: @ à esquerda e logo Connect no centro, em todas as lâminas */
+.cab { top: 34px; left: 40px; right: 40px; justify-content: space-between; font-size: 22px; font-weight: 500; color: var(--cinza2); letter-spacing: -0.01em; }
+.cab .logo { position: absolute; left: 50%; top: 52px; width: 190px; transform: translateX(-50%); }
+.rod { left: 84px; bottom: 64px; }
+.botao { display: flex; align-items: center; justify-content: center; width: 70px; height: 70px; border-radius: 50%; background: var(--tinta); color: #F7F8FA; }
+.botao:empty { display: none; }
+.botao .seta { width: 30px; height: 26px; }
+
+/* malha de grafeno da marca (pontos ligados em hexágono), uma posição por lâmina */
+.malha { width: 340px; opacity: 1; }
+.m1 { right: -70px; top: 120px; } .m2 { left: -110px; bottom: 150px; width: 270px; opacity: .7; }
+.n2 .m1 { right: auto; left: -90px; top: 110px; } .n2 .m2 { left: auto; right: -80px; bottom: 170px; }
+.n3 .m1 { top: auto; bottom: 40px; right: 60px; } .n3 .m2 { display: none; }
+.n4 .m1 { top: 110px; right: -100px; } .n4 .m2 { left: auto; right: -60px; bottom: 60px; width: 220px; }
+.n5 .m1 { top: auto; bottom: 140px; right: -60px; } .n5 .m2 { left: -90px; top: 150px; bottom: auto; }
+.ultima .m1 { right: -100px; top: 250px; width: 240px; } .ultima .m2 { left: -110px; bottom: auto; top: 330px; width: 220px; }
+
+/* anotação à mão: a seta "aqui, ó" só na capa, apontando o toque */
+.nota-capa { display: none; }
+.n1 .nota-capa { display: block; z-index: 4; left: 320px; top: 1060px; width: 420px; }
+.nota-txt { display: block; font-family: "Caveat", cursive; font-size: 66px; line-height: 1; color: var(--azul); transform: rotate(-6deg); margin: 0 0 -6px 6px; }
+.nota-capa svg { display: block; width: 420px; height: 170px; }
+.nota-seta { stroke-dasharray: 1; stroke-dashoffset: 0; }
+
+/* título: peso leve cinza; o *destaque* vira preto pesado (o contraste da referência) */
+.tit { font-weight: 300; letter-spacing: -0.055em; line-height: 0.94; color: var(--cinza); }
+.tit .dt { font-weight: 800; color: var(--tinta); letter-spacing: -0.05em; }
+.tit-pequeno { font-weight: 700; color: var(--tinta); letter-spacing: -0.04em; line-height: 1.02; text-align: center; }
+/* destaque do título: traço de caneta azul que se desenha embaixo da palavra */
+.db { left: -2%; right: -2%; top: auto; bottom: -0.1em; height: 0.16em; transform-origin: left center; background: url("assets/traco.svg") center / 100% 100% no-repeat; }
+.dw:not(:last-child) .db { right: -0.3em; }
+.txt .db, .it-t .db, .sub .db { display: none; }
+.rl { background: var(--azul); height: 0.08em; }
+.risc .rt { color: var(--cinza); }
+
+.sub { font-size: 38px; line-height: 1.2; font-weight: 400; color: var(--cinza2); letter-spacing: -0.02em; }
+
+.rot { align-self: flex-start; font-size: 26px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--azul); display: inline-flex; gap: 10px; align-items: center; }
+.rot .seta { display: none; }
+
+.txt { display: flex; flex-direction: column; gap: 30px; }
+.txt .p { font-size: 56px; line-height: 1.12; letter-spacing: -0.035em; font-weight: 400; color: var(--tinta); }
+.txt b, .txt .dt { font-weight: 800; }
+
+/* capa: título à esquerda, objeto recortado grande à direita invadindo o texto */
+.t-capa .palco { justify-content: flex-start; padding-top: 60px; }
+.t-capa .tit { position: relative; z-index: 1; max-width: 760px; }
+.t-capa .sub { position: relative; z-index: 3; max-width: 420px; }
+.md { background: none; }
+/* foto como cópia impressa: borda branca, um pouco torta, sangrando pela borda */
+.t-capa .md-capa { position: absolute; z-index: 2; right: -40px; bottom: -420px; width: 560px; height: 700px; padding: 14px; background: #F7F8FA; border-radius: 10px;
+  transform: rotate(-4deg); box-shadow: 0 30px 50px rgba(24,26,32,.25), 0 4px 10px rgba(24,26,32,.12); }
+.t-capa .md-capa img { border-radius: 4px; }
+
+/* mídia comum: cartão branco de cantos redondos; recorte (png) sem cartão */
+.md-baixo, .md-grande { padding: 14px; background: #F7F8FA; border-radius: 10px; box-shadow: 0 26px 44px rgba(24,26,32,.22), 0 4px 10px rgba(24,26,32,.1); }
+.md-baixo img, .md-grande img { border-radius: 4px; }
+
+/* lista: "PALAVRA: explicação", sem cartão; a palavra em *destaque* sai azul e pesada */
+.lista { gap: 40px; font-size: 54px; }
+.it { gap: 22px; align-items: baseline; line-height: 1.12; letter-spacing: -0.035em; font-weight: 400; color: var(--tinta); }
+.it-t .dt { font-weight: 800; color: var(--azul); text-transform: uppercase; letter-spacing: -0.02em; }
+.mk { width: 1.1em; height: 1.1em; border-radius: 50%; background: var(--azul); align-self: center; }
+.mk-numero b { color: #F7F8FA; font-size: 0.6em; font-weight: 800; }
+.mk-ponto { display: none; }
+.ck-p { stroke: #F7F8FA; stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round; }
+.ck { width: 70%; height: 70%; }
+.ck-c { fill: none; }
+/* conclusão da lista numa caixa preta, como na referência */
+.t-lista .palco > .txt { background: var(--tinta); border-radius: 18px; padding: 26px 32px; margin-top: 10px; }
+.t-lista .palco > .txt .p { color: #F7F8FA; font-weight: 700; font-size: 46px; }
+
+/* número grande azul, sem bloco */
+.t-numero .palco { align-items: center; }
+.num-grande { font-size: 300px; font-weight: 800; letter-spacing: -0.06em; line-height: 0.9; color: var(--azul); margin-bottom: 10px; }
+.num-grande .pre, .num-grande .suf { font-size: 0.32em; font-weight: 300; color: var(--cinza); letter-spacing: -0.04em; }
+.num-grande .pre { margin-right: 0.12em; }
+.t-numero .txt .p { text-align: center; text-wrap: balance; color: var(--cinza2); font-size: 40px; }
+
+/* fecho: frase centralizada, imagem no meio, faixa preta embaixo com o convite */
+.ultima .palco { bottom: 0; }
+.ultima .tit { text-align: center; color: var(--cinza); }
+.ultima .md-baixo { order: 1; align-self: center; width: 620px; margin: 10px 0 -60px; transform: rotate(3deg); position: relative; z-index: 2; }
+.ultima .palco > .txt { order: 2; position: relative; z-index: 3; margin: 0 calc(-1 * var(--mx)); background: var(--tinta); padding: 44px 60px 58px; gap: 26px; align-items: center; }
+.ultima .palco > .txt .p { color: #F7F8FA; text-align: center; font-size: 50px; font-weight: 700; line-height: 1.1; letter-spacing: -0.04em; text-wrap: balance; }
+/* convite final: botão azul em pílula, a ação em destaque */
+.ultima .palco > .txt .p + .p { display: inline-block; background: var(--azul); color: #F7F8FA; font-size: 35px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.2; padding: 24px 40px; border-radius: 999px; text-wrap: initial; }
+
+/* texto e lista ocupam a página como na referência */
+.t-texto:not(.ultima) .palco, .t-lista .palco { justify-content: center; }

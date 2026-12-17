@@ -1,0 +1,20 @@
+Skill/
+.playwright-mcp/
+
+# ambiente local
+*.local.json
+.env
+.env.*
+!.env.example
+
+# artefatos que se regeneram
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.exe
+.DS_Store
+Thumbs.db
+*.bak
+*.orig
+*.tmp
