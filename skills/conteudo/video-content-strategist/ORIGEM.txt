@@ -1,3 +1,0 @@
-alirezarezvani/claude-skills @ 91a1ddaab1ae8fe95b8ecd3e98419458db86a992
-marketing-skill/video-content-strategist (v2.14.5, MIT), instalada em 10/11/2026
-Adaptada em 10/11/2026: caminho do contexto, regras locais (pt-BR, números, vídeo sem gravação), 60 s como recomendação, skills relacionadas instaladas.

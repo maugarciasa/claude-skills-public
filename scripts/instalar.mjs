@@ -34,8 +34,6 @@ const skills = lista(opcoes.skill);
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..', 'skills');
 const destino = resolve(opcoes.destino);
 
-// ponytail* vem do plugin ponytail@ponytail; browser-harness tem o CLI abandonado.
-const soEspelho = (nome) => nome.startsWith('ponytail') || nome === 'browser-harness';
 const pastas = (dir) =>
   readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name).sort();
 // lstat, e não existsSync: um link quebrado também ocupa o nome.
@@ -51,7 +49,6 @@ for (const cat of pastas(raiz)) {
   for (const nome of pastas(join(raiz, cat))) {
     if (skills && !skills.includes(nome)) continue;
     achadas.add(nome);
-    if (soEspelho(nome)) continue;
     const alvo = join(destino, nome);
     if (ocupado(alvo)) {
       (existsSync(alvo) ? puladas : quebradas).push(nome);

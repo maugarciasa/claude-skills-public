@@ -19,8 +19,6 @@ foreach ($cat in Get-ChildItem $raiz -Directory) {
     if ($Categoria -and $cat.Name -notin $Categoria) { continue }
     foreach ($sk in Get-ChildItem $cat.FullName -Directory) {
         if ($Skill -and $sk.Name -notin $Skill) { continue }
-        if ($sk.Name -like 'ponytail*') { continue }  # vem do plugin ponytail@ponytail; junction carregaria uma segunda cópia
-        if ($sk.Name -eq 'browser-harness') { continue }  # CLI abandonado (SETUP.md); fica no repo só como espelho
         $alvo = Join-Path $Destino $sk.Name
         if (Test-Path $alvo) { $puladas += $sk.Name; continue }
         if ($Copiar) { Copy-Item $sk.FullName $alvo -Recurse }
