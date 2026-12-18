@@ -58,7 +58,7 @@ scripts/catalogo.mjs                  valida as skills e gera o catálogo abaixo
 ## Catálogo
 
 <!-- catalogo:inicio -->
-121 skills em 9 categorias.
+107 skills em 9 categorias.
 
 ### Método de trabalho (30)
 
@@ -97,35 +97,21 @@ Planejar, depurar, testar, revisar e entregar. Inclui o ciclo obra/superpowers e
 | [writing-plans](skills/metodo/writing-plans) | Use quando houver uma especificação para uma tarefa com várias etapas, antes de mexer no código. |
 | [writing-skills](skills/metodo/writing-skills) | Use ao criar, editar ou validar skills antes de publicar. |
 
-### Estilo de resposta (25)
+### Estilo de resposta (11)
 
 Modos que mudam como o agente escreve: caveman, ponytail e anti-"cara de IA".
 
 | Skill | O que faz |
 |---|---|
-| [cavecrew](skills/estilo-resposta/cavecrew) | Delega investigação, edição pequena ou revisão de diff aos subagentes cavecrew, em vez de fazer na linha. |
 | [caveman](skills/estilo-resposta/caveman) | Voz caveman: resposta primeiro, sem enrolação, com todos os fatos técnicos. |
 | [caveman-commit](skills/estilo-resposta/caveman-commit) | Escreve mensagem de commit no padrão Conventional Commits, comprimida ao essencial. |
-| [caveman-compress](skills/estilo-resposta/caveman-compress) | Comprime um arquivo de memória, como CLAUDE.md ou uma lista de tarefas, no formato caveman para economizar tokens, mantendo um backup legível. |
-| [caveman-discover](skills/estilo-resposta/caveman-discover) | Encontra e rotula todos os fluxos de LLM do repositório, para o Caveman Cloud agrupar o gasto por fluxo. |
-| [caveman-evidence-review](skills/estilo-resposta/caveman-evidence-review) | Revisão somente leitura das evidências do Caveman Cloud: custo, Cave Score, fluxos, traços, latência, erros e economia. |
-| [caveman-explore](skills/estilo-resposta/caveman-explore) | Explorador somente leitura do repositório, para se localizar no começo ou quando uma busca direta falhou. |
-| [caveman-help](skills/estilo-resposta/caveman-help) | Cartão de referência rápida dos três skills caveman e seus comandos. |
-| [caveman-learn](skills/estilo-resposta/caveman-learn) | Age sobre um relatório de aprendizado do Caveman: revisa os maiores gastos de tokens e aplica correções que reduzem custo, pedindo consentimento a cada edição. |
-| [caveman-manage](skills/estilo-resposta/caveman-manage) | Inspeciona o ciclo de vida dos experimentos do Caveman Cloud e bloqueia execuções inseguras. |
-| [caveman-optimize](skills/estilo-resposta/caveman-optimize) | Transforma uma observação de otimização do Caveman em um candidato escolhido pelo operador, com avaliação de linha de base pareada. |
 | [caveman-review](skills/estilo-resposta/caveman-review) | Revisão de código comprimida: uma linha por achado, com local, problema e correção. |
-| [caveman-setup](skills/estilo-resposta/caveman-setup) | Liga um repositório ao gateway do Caveman Cloud, para medir cada requisição de LLM sem mudar o comportamento. |
-| [caveman-stats](skills/estilo-resposta/caveman-stats) | Mostra o uso de tokens de saída e de cache da sessão atual do Claude Code, ou localiza o relatório nativo de uso. |
 | [i-have-adhd](skills/estilo-resposta/i-have-adhd) | Formata a resposta para quem tem TDAH: começa pela próxima ação, numera etapas, repete o estado entre turnos e evita desvios. |
 | [no-ai-slop](skills/estilo-resposta/no-ai-slop) | Edita rascunhos deixando a escrita mais clara e humana, mantendo a voz da pessoa, ou só aponta padrões de texto de IA. |
 | [opus.fable](skills/estilo-resposta/opus.fable) | Método para planejar e executar tarefas de várias etapas (implementar, corrigir, investigar, refatorar, auditar). |
 | [padrao-ia-not](skills/estilo-resposta/padrao-ia-not) | Redige texto humanizado, sem os padrões de escrita de IA catalogados pela Wikipédia (Signs of AI writing). |
 | [ponytail](skills/estilo-resposta/ponytail) | Modo de dev sênior preguiçoso: a menor mudança que resolve a tarefa por completo, com resposta que se lê numa passada. |
 | [ponytail-audit](skills/estilo-resposta/ponytail-audit) | Auditoria de qualidade do repo inteiro: bugs, falhas de segurança, o que quebra sob carga real, código arriscado sem teste, caminhos lentos e o que apagar, juntar ou d… |
-| [ponytail-debt](skills/estilo-resposta/ponytail-debt) | Lista cada comentário `shortcut:` (e os `ponytail:` antigos) como registro de dívida técnica. |
-| [ponytail-gain](skills/estilo-resposta/ponytail-gain) | Mostra a economia medida pelo ponytail (código, custo, velocidade) no benchmark. |
-| [ponytail-help](skills/estilo-resposta/ponytail-help) | Referência rápida dos níveis, skills e comandos do ponytail. |
 | [ponytail-review](skills/estilo-resposta/ponytail-review) | Revisão de qualidade de uma mudança: a lógica está certa, é segura, aguenta carga real, o código arriscado tem teste, é rápida e cada linha é necessária. |
 | [unslop](skills/estilo-resposta/unslop) | Transforma uma UI com cara de gerada por IA numa interface desenhada, com personalidade própria. |
 
