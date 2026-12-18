@@ -58,7 +58,7 @@ scripts/catalogo.mjs                  valida as skills e gera o catálogo abaixo
 ## Catálogo
 
 <!-- catalogo:inicio -->
-107 skills em 9 categorias.
+94 skills em 9 categorias.
 
 ### Método de trabalho (30)
 
@@ -115,33 +115,20 @@ Modos que mudam como o agente escreve: caveman, ponytail e anti-"cara de IA".
 | [ponytail-review](skills/estilo-resposta/ponytail-review) | Revisão de qualidade de uma mudança: a lógica está certa, é segura, aguenta carga real, o código arriscado tem teste, é rápida e cada linha é necessária. |
 | [unslop](skills/estilo-resposta/unslop) | Transforma uma UI com cara de gerada por IA numa interface desenhada, com personalidade própria. |
 
-### Frontend e design (21)
+### Frontend e design (8)
 
 Interface, design, acessibilidade, React/Next e mobile.
 
 | Skill | O que faz |
 |---|---|
-| [alinhamento-optico-pill](skills/frontend/alinhamento-optico-pill) | Use ao criar ou revisar botões, chips, badges e tags em formato de pílula, com ícone e texto (border-radius 999px, rounded-full, botões só com ícone). |
-| [apple-design](skills/frontend/apple-design) | A abordagem da Apple para design de interface e movimento fluido e físico, traduzida para a web. |
-| [ask-sonner](skills/frontend/ask-sonner) | Guia do Sonner, a biblioteca de toasts para React: instalação, Toaster, toast(), toasts de promessa e carregamento, atualização e descarte. |
-| [break-ui](skills/frontend/break-ui) | Tenta quebrar uma peça de UI com dados do pior caso: nomes longos, e-mails sem quebra, campos ausentes, listas vazias ou enormes. |
-| [design-taste-frontend](skills/frontend/design-taste-frontend) | Taste skill 2.5.1: skill de frontend contra cara de IA genérica. |
-| [emil-design-eng](skills/frontend/emil-design-eng) | A filosofia de engenharia de design de Emil Kowalski para acabamento de UI, componentes, decisões de animação e detalhes que fazem o software parecer bem feito. |
 | [fixing-accessibility](skills/frontend/fixing-accessibility) | Audita e corrige problemas de acessibilidade em HTML: rótulos ARIA, navegação por teclado, foco, contraste e erros de formulário. |
 | [frontend-design](skills/frontend/frontend-design) | Orientação para um design visual distinto e intencional ao criar uma interface nova ou reformular uma existente. |
-| [i18next-localization](skills/frontend/i18next-localization) | Leva um app de textos fixos para localizado e traduzido continuamente com i18next (Locize opcional): configuração, t() e chaves. |
 | [impeccable](skills/frontend/impeccable) | Use quando quiser desenhar, redesenhar, criticar, auditar, polir, simplificar, reforçar ou animar uma interface de frontend. |
-| [mobile-native](skills/frontend/mobile-native) | Faz um app web parecer nativo no celular, com os pequenos ajustes de CSS e meta tags que o separam de um site no navegador. |
-| [modern-web-guidance](skills/frontend/modern-web-guidance) | Ferramenta de busca de boas práticas modernas de desenvolvimento web. |
-| [pick-ui-library](skills/frontend/pick-ui-library) | Escolhe a biblioteca certa para uma tarefa de frontend, a partir de uma lista curada: componentes básicos, toasts, gavetas, menus, gráficos, virtualização e estado. |
 | [shadcn](skills/frontend/shadcn) | Gerencia componentes e projetos shadcn: adicionar, buscar, corrigir, depurar, estilizar e compor interfaces, incluindo chats. |
-| [site-cinematografico](skills/frontend/site-cinematografico) | Cria sites cinematográficos de rolagem para apresentar produto, serviço, marca ou evento: vídeo gerado por IA vira sequência de quadros num canvas que anda com a rolagem. |
-| [ui-ux-pro-max](skills/frontend/ui-ux-pro-max) | Inteligência de design UI/UX para web, mobile e desktop. |
 | [vercel-composition-patterns](skills/frontend/vercel-composition-patterns) | Padrões de composição em React que escalam. |
 | [vercel-react-best-practices](skills/frontend/vercel-react-best-practices) | Diretrizes de otimização de desempenho em React e Next.js, da engenharia da Vercel. |
 | [web-design-guidelines](skills/frontend/web-design-guidelines) | Revisa código de interface quanto à conformidade com as diretrizes de interface da web. |
 | [web-quality-audit](skills/frontend/web-quality-audit) | Faz uma auditoria de qualidade web com evidências: desempenho, acessibilidade, SEO, boas práticas e navegação por agentes. |
-| [write-swift](skills/frontend/write-swift) | Como escrever Swift moderno: modelar com tipos de valor, segurança de concorrência do Swift 6 e concorrência acessível. |
 
 ### Animação de interface (6)
 
