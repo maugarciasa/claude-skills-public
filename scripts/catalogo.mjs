@@ -12,6 +12,9 @@ const README = join(RAIZ, 'README.md');
 const INICIO = '<!-- catalogo:inicio -->';
 const FIM = '<!-- catalogo:fim -->';
 const checar = process.argv.includes('--check');
+// Descrições em português, mostradas no catálogo; o SKILL.md segue em inglês onde estava.
+const DESCRICOES_PT = JSON.parse(readFileSync(join(RAIZ, 'scripts', 'descricoes-pt.json'), 'utf8'));
+const encontradas = new Set();
 
 const CATEGORIAS = {
   metodo: ['Método de trabalho', 'Planejar, depurar, testar, revisar e entregar. Inclui o ciclo obra/superpowers e utilitários de engenharia.'],
@@ -67,9 +70,13 @@ for (const cat of readdirSync(SKILLS).sort()) {
     if (!fm.name) erros.push(`skills/${cat}/${nome}: frontmatter sem name`);
     else if (fm.name !== nome) erros.push(`skills/${cat}/${nome}: name "${fm.name}" difere da pasta`);
     if (!fm.description) erros.push(`skills/${cat}/${nome}: frontmatter sem description`);
-    (porCategoria[cat] ??= []).push({ nome, desc: fm.description ?? '' });
+    encontradas.add(nome);
+    if (!DESCRICOES_PT[nome]) erros.push(`skills/${cat}/${nome}: sem descrição em português em scripts/descricoes-pt.json`);
+    (porCategoria[cat] ??= []).push({ nome, desc: DESCRICOES_PT[nome] ?? fm.description ?? '' });
   }
 }
+
+for (const nome of Object.keys(DESCRICOES_PT)) if (!encontradas.has(nome)) erros.push(`descrição sobrando, sem skill: ${nome}`);
 
 const total = Object.values(porCategoria).reduce((n, l) => n + l.length, 0);
 let md = `${total} skills em ${Object.keys(porCategoria).length} categorias.\n`;
