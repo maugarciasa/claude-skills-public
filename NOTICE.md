@@ -18,6 +18,20 @@ Este repositório reúne skills próprias e skills de terceiros. Abaixo estão a
 | `real-sfx/vendor` (pacote uisfx) | **a confirmar** | `skills/video-audio/real-sfx/vendor/` |
 | `ui-ux-pro-max/data/google-font-licenses.json` | Dados de licença de fontes do Google Fonts (**a confirmar**) | `skills/frontend/ui-ux-pro-max/data/` |
 
+## Músicas e sons com atribuição obrigatória
+
+| Arquivo | Licença | Crédito | Onde está |
+|---|---|---|---|
+| Músicas "Happy Beats / Business Moves" (vol. 1, 9, 10, 11 e 12), de Sascha Ende | CC BY 4.0 | "Music: Sascha Ende, ende.app (CC BY 4.0)" | `skills/video-audio/brag/assets/music/` (ver o `README.md` da pasta) |
+| Efeitos sonoros (chime, click, glitch, whoosh, etc.) | Pixabay Content License (uso livre, crédito não obrigatório) | Listados em `CREDITS.md` | `skills/video-audio/media-use/audio/assets/sfx/` |
+| Efeitos sonoros do Woven SFX | CC0 1.0 | Não exigido | `skills/video-audio/editor-video/assets/sfx/woven/` |
+
+## Avisos detalhados do editor-video
+
+O `editor-video` tem um arquivo próprio com cada parte de terceiros, incluindo código adaptado de outro projeto MIT, fontes e modelos: [THIRD_PARTY_NOTICES.md](skills/video-audio/editor-video/THIRD_PARTY_NOTICES.md).
+
+Atenção: o `LICENSE.md` do `editor-video` diz que o software é distribuído só para quem tem acesso liberado ao produto. Essa restrição vale para o código próprio dele, e não se aplica às partes de terceiros listadas no aviso.
+
 ## Sem licença declarada
 
 As demais skills não trazem licença nem origem nos arquivos. Antes de redistribuir este repositório fora do uso pessoal, confirme a origem de cada uma.
