@@ -102,7 +102,7 @@ no meio), já na ordem final:
 }
 ```
 
-- A chave de `sources` é o nome do arquivo sem extensão. Caminho absoluto. No Windows, escape a barra no JSON (`"C:\\Users\\Mau\\..."`) ou use barra normal (`"C:/Users/Mau/..."`).
+- A chave de `sources` é o nome do arquivo sem extensão. Caminho absoluto. No Windows, escape a barra no JSON (`"C:\\Users\\SEU_USUARIO\\..."`) ou use barra normal (`"C:/Users/SEU_USUARIO/..."`).
 - `start` um pouco antes da primeira palavra e `end` um pouco depois da última (0,1 a 0,3 s de folga em
   silêncio). Nunca deixe a folga entrar na tomada de antes ou de depois: o corte pela onda aperta o resto.
 - Retomada colada ("…profissional… Que") : comece e termine no vale da onda, nunca pegue o pedaço da

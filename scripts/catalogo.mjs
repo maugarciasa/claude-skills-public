@@ -19,8 +19,8 @@ const CATEGORIAS = {
   frontend: ['Frontend e design', 'Interface, design, acessibilidade, React/Next e mobile.'],
   animacao: ['Animação de interface', 'Vocabulário, auditoria e criação de animações de UI.'],
   'video-audio': ['Vídeo e áudio', 'Remotion, Hyperframes, edição, legenda, efeitos sonoros, voz e avatar.'],
-  conteudo: ['Conteúdo e marca', 'Carrossel, logo, imagem, estratégia de vídeo e YouTube.'],
-  'qualidade-seguranca': ['Qualidade e segurança', 'Auditorias, testes E2E e engenharia reversa.'],
+  conteudo: ['Conteúdo', 'Escrita de copy para páginas e anúncios.'],
+  'qualidade-seguranca': ['Qualidade e segurança', 'Auditorias, testes E2E e revisão de segurança.'],
   automacao: ['Automação', 'Navegador, desktop e grafo de conhecimento.'],
   'banco-backend': ['Banco e backend', 'Postgres e Supabase.'],
 };

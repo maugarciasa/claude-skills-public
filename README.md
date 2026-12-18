@@ -1,50 +1,64 @@
-# claude-skills
+# Skills do Claude Code
 
-Coleção pessoal de skills do [Claude Code](https://claude.com/claude-code) e a configuração global que acompanha. Espelha o que está instalado na máquina, para restaurar tudo numa máquina nova (guia em [SETUP.md](SETUP.md)).
+Coleção de skills para o [Claude Code](https://claude.com/claude-code), organizada por área. Cada skill é uma pasta com um `SKILL.md`: o Claude carrega a skill sozinho quando a descrição dela combina com o que você pede. Você não precisa chamar nada à mão.
+
+## O que você precisa
+
+- Claude Code instalado.
+- Node.js 18.17 ou mais novo, para o instalador (confira com `node -v`).
+- Git, para baixar o repositório.
+
+## Instalar
+
+```bash
+git clone https://github.com/maugarciasa/claude-skills-public.git
+cd claude-skills-public
+node scripts/instalar.mjs
+```
+
+No Windows, também vale o PowerShell: `.\scripts\instalar.ps1`.
+
+O instalador liga cada skill em `~/.claude/skills`, que é a pasta que o Claude Code lê. Por padrão ele cria um atalho (junction no Windows, symlink no Mac e no Linux), então **não apague a pasta clonada**. Se preferir copiar, use `--copiar`.
+
+Escolha o que instalar:
+
+```bash
+node scripts/instalar.mjs --categoria frontend,metodo    # só estas categorias
+node scripts/instalar.mjs --skill shadcn,webapp-testing  # só estas skills
+node scripts/instalar.mjs --copiar                       # copia em vez de ligar
+```
+
+Depois de instalar, reinicie o Claude Code.
+
+## Atualizar e remover
+
+- Atualizar: `git pull` dentro da pasta clonada. Se você instalou com atalho, nada mais é preciso; se copiou, rode o instalador de novo com `--copiar`.
+- Remover: apague só os atalhos ou pastas com o nome da skill dentro de `~/.claude/skills`. A pasta clonada pode ficar ou sair.
+
+## Antes de usar
+
+- **Chave de serviço externo:** `heygen-avatar` e `heygen-video` pedem conta e chave de API da HeyGen. `media-use` usa provedores pagos e gratuitos; a configuração está em `skills/video-audio/media-use/references/setup-providers.md`.
+- **Licença de uso comercial:** as skills `remotion-*` seguem o Remotion, que pode exigir licença paga para uso em empresa (veja `remotion-license`).
+- **Licença própria:** `editor-video` traz um `LICENSE.md` com todos os direitos reservados. Leia antes de reaproveitar o código.
+- **Ferramentas locais:** `graphify` e `agent-desktop` instalam ou pedem ferramentas no computador.
+
+## Créditos e licenças
+
+As licenças de terceiros estão em [NOTICE.md](NOTICE.md).
 
 ## Estrutura
 
 ```
 skills/<categoria>/<skill>/SKILL.md   uma pasta por skill, agrupada por categoria
-config/claude/                        settings, CLAUDE.md, subagentes e memória por projeto
+scripts/instalar.mjs                  liga ou copia as skills em ~/.claude/skills (Windows, macOS e Linux)
+scripts/instalar.ps1                  o mesmo, em PowerShell
 scripts/catalogo.mjs                  valida as skills e gera o catálogo abaixo
-scripts/instalar.mjs                  liga as skills em ~/.claude/skills (Windows, macOS e Linux)
-scripts/instalar.ps1                  o mesmo, em PowerShell (só Windows)
-SETUP.md                              passo a passo de máquina nova
 ```
-
-Cada pasta de skill tem um `SKILL.md` com frontmatter (`name` igual ao nome da pasta e `description`, que decide quando o Claude dispara a skill), mais `references/`, scripts ou assets opcionais.
-
-## Instalar
-
-O Claude Code só lê `~/.claude/skills/<nome>`, sem categorias. O mesmo comando serve no Windows, no macOS e no Linux (precisa do Node 18.17 ou mais novo):
-
-```bash
-node scripts/instalar.mjs                                  # tudo
-node scripts/instalar.mjs --categoria frontend,animacao    # só estas categorias
-node scripts/instalar.mjs --skill shadcn,video --copiar    # só estas, copiando
-```
-
-Ele cria junction no Windows e symlink no macOS e no Linux, então o clone precisa continuar no disco (a não ser com `--copiar`). No Windows, o `instalar.ps1` de antes continua valendo:
-
-```powershell
-# tudo, ou só parte (cria junctions; o clone precisa continuar no disco)
-.\scripts\instalar.ps1
-.\scripts\instalar.ps1 -Categoria frontend,animacao
-.\scripts\instalar.ps1 -Skill shadcn,video -Copiar    # copia em vez de junction
-```
-
-```powershell
-# uma skill pelo npx skills (o CLI acha skills em skills/<categoria>/<skill>)
-npx skills add https://github.com/maugarciasa/claude-skills --skill shadcn -g -y
-```
-
-Os dois instaladores nunca sobrescrevem: entrada que já existe em `~/.claude/skills` é preservada e listada.
 
 ## Catálogo
 
 <!-- catalogo:inicio -->
-143 skills em 9 categorias.
+121 skills em 9 categorias.
 
 ### Método de trabalho (30)
 
@@ -190,37 +204,17 @@ Remotion, Hyperframes, edição, legenda, efeitos sonoros, voz e avatar.
 | [remotion-upgrade](skills/video-audio/remotion-upgrade) | Upgrade Remotion, and related packages |
 | [video](skills/video-audio/video) | When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos r… |
 
-### Conteúdo e marca (21)
+### Conteúdo (1)
 
-Carrossel, logo, imagem, estratégia de vídeo e YouTube.
+Escrita de copy para páginas e anúncios.
 
 | Skill | O que faz |
 |---|---|
-| [ad-creative](skills/conteudo/ad-creative) | When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn,… |
-| [ads](skills/conteudo/ads) | When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why… |
-| [carrossel-pro](skills/conteudo/carrossel-pro) | Faz carrossel de Instagram que se mexe, com o Claude. |
 | [copywriting](skills/conteudo/copywriting) | When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. |
-| [ig-audit](skills/conteudo/ig-audit) | Post-mortem on what the user has already posted - which reels actually worked, why, and what to stop making. |
-| [ig-caption](skills/conteudo/ig-caption) | Write the Instagram caption - the line that survives the "... |
-| [ig-carousel](skills/conteudo/ig-carousel) | Build an Instagram carousel - the cover that earns the swipe, slide-by-slide copy, and the 1080x1350 files to upload. |
-| [ig-comment](skills/conteudo/ig-comment) | Write comments on other people's Instagram posts and reels that read as a person with an opinion, not a bot. |
-| [ig-dm](skills/conteudo/ig-dm) | Write Instagram DMs that get replies - the keyword delivery, the first message to someone who engaged, the collab pitch, and the two follow-ups. |
-| [ig-human](skills/conteudo/ig-human) | Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it… |
-| [ig-plan](skills/conteudo/ig-plan) | Build the week on Instagram - what to post, which format, when, and who to engage with. |
-| [ig-profile](skills/conteudo/ig-profile) | Score an Instagram profile out of 100 against a 12-part rubric and rewrite the parts that lose points - name field, bio, link, highlights, pinned three, grid. |
-| [ig-reel](skills/conteudo/ig-reel) | Write an Instagram Reel from a raw idea - hook options off 26 formulas, the spoken script, the on-screen text, and a timed beat sheet - in the user's own voice and sco… |
-| [ig-reply](skills/conteudo/ig-reply) | Handle the comments under the user's own reels and posts - draft replies to the ones worth answering, sorted by which ones are. |
-| [ig-repurpose](skills/conteudo/ig-repurpose) | Turn one long asset - a YouTube video, podcast, livestream, newsletter, blog post or client call - into a week of reels and carousels. |
-| [ig-story](skills/conteudo/ig-story) | Write the day's Instagram Stories - the frame-by-frame sequence, which stickers to use where, and the one that moves people into the DMs. |
-| [ig-viral](skills/conteudo/ig-viral) | Go and find the reels that are actually working right now in the user's niche, rank them by how far each beat its own account, name the hook formula each one used, and… |
-| [image](skills/conteudo/image) | When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social grap… |
-| [logo-generator](skills/conteudo/logo-generator) | Generate professional SVG logos and high-end showcase images. |
-| [video-content-strategist](skills/conteudo/video-content-strategist) | Use for video strategy, video scripts (roteiro de vídeo), YouTube SEO, short-form pipelines (Reels, TikTok, Shorts) or turning long content into video, before scripting. |
-| [yt-master](skills/conteudo/yt-master) | Plans and improves YouTube ideas, titles, thumbnail concepts, scripts, retention, channel strategy, and metric-based diagnosis. |
 
-### Qualidade e segurança (8)
+### Qualidade e segurança (7)
 
-Auditorias, testes E2E e engenharia reversa.
+Auditorias, testes E2E e revisão de segurança.
 
 | Skill | O que faz |
 |---|---|
@@ -228,12 +222,11 @@ Auditorias, testes E2E e engenharia reversa.
 | [audit-website](skills/qualidade-seguranca/audit-website) | Audit a website with the squirrelscan CLI or the hosted squirrelscan MCP server and fix the findings in code. |
 | [playwright-best-practices](skills/qualidade-seguranca/playwright-best-practices) | Use when writing Playwright tests, fixing flaky tests, debugging failures, implementing Page Object Model, configuring CI/CD, optimizing performance, mocking APIs, han… |
 | [prune-tests](skills/qualidade-seguranca/prune-tests) | Prune tests that guard no behavior. |
-| [reverse-engineer-anything](skills/qualidade-seguranca/reverse-engineer-anything) | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applica… |
 | [security-audit](skills/qualidade-seguranca/security-audit) | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. |
 | [semgrep](skills/qualidade-seguranca/semgrep) | Runs a Semgrep security scan over a codebase: detects languages, selects rulesets, presents the plan for explicit approval, then runs every approved ruleset through sc… |
 | [webapp-testing](skills/qualidade-seguranca/webapp-testing) | Toolkit for interacting with and testing local web applications using Playwright. |
 
-### Automação (4)
+### Automação (3)
 
 Navegador, desktop e grafo de conhecimento.
 
@@ -241,7 +234,6 @@ Navegador, desktop e grafo de conhecimento.
 |---|---|
 | [agent-browser](skills/automacao/agent-browser) | Browser automation CLI for AI agents. |
 | [agent-desktop](skills/automacao/agent-desktop) | Operate desktop apps on macOS, Windows, and Linux through native accessibility trees with agent-desktop. |
-| [browser-harness](skills/automacao/browser-harness) | Control a real browser via CDP: clicking, typing, navigation, logged-in sessions, JS-rendered or bot-protected pages. |
 | [graphify](skills/automacao/graphify) | Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the existing graph should… |
 
 ### Banco e backend (1)
@@ -253,27 +245,8 @@ Postgres e Supabase.
 | [supabase-postgres-best-practices](skills/banco-backend/supabase-postgres-best-practices) | Postgres best practices maintained by Supabase, for Postgres running anywhere. |
 <!-- catalogo:fim -->
 
-As skills `ponytail*` estão aqui só como espelho de referência: no Claude Code elas vêm do plugin `ponytail@ponytail`, e não se cria junction para elas. `browser-harness` também fica só como espelho: o CLI dela está abandonado. Os instaladores pulam as duas. `caveman` e o ciclo `superpowers` carregam daqui, pelos instaladores.
-
-Não espelhadas de propósito: `nallon-marketing` (repositório próprio, `maugarciasa/nallon-marketing`, clonado em `C:\dev\marketing`, com vídeos e marcas), `chrome-extensions` (fica sem atalho em `~/.claude/skills`) e `synced` (controle interno do app).
-
-## Configuração (`config/`)
-
-| Caminho | O que é | Restaura em |
-|---|---|---|
-| [config/claude/settings.json](config/claude/settings.json) | Settings globais: permissões e `autoMode`, `skillOverrides`, hooks, plugins e marketplaces, idioma e tema. | `~/.claude/settings.json` |
-| [config/claude/CLAUDE.md](config/claude/CLAUDE.md) | Instruções globais do usuário (precedência, autonomia, Karpathy, Jev, Supabase, worktrees). | `~/.claude/CLAUDE.md` |
-| [config/claude/MAQUINA.md](config/claude/MAQUINA.md) | Notas da máquina, lidas antes de mexer na configuração. | `~/.claude/MAQUINA.md` |
-| [config/claude/RTK.md](config/claude/RTK.md) | Notas do RTK (hook desligado). | `~/.claude/RTK.md` |
-| [config/claude/agents/](config/claude/agents) | Os 14 subagentes globais: 8 auditores do `audit-project`, 5 do `impeccable` e o `estrutura-reviewer`. | `~/.claude/agents/` |
-| [config/claude/hooks/](config/claude/hooks) | Hooks globais chamados pelo `settings.json`. | `~/.claude/hooks/` |
-| [config/claude/memoria/](config/claude/memoria) | Memória automática por projeto (fatos curados, não transcrições), uma pasta por slug. | `~/.claude/projects/<slug>/memory/` |
-
-O repo é privado porque `memoria/` e `settings.json` descrevem infraestrutura interna. Fora do versionamento: credenciais, `~/.claude.json`, arquivos `.env` e SSH config; vêm da pasta `backup-claude` e da mídia externa descritas no `SETUP.md`. O `config/` reflete a máquina em 15/12/2026; as pastas de `memoria/` de projetos que já não existem ficaram como histórico.
-
-## Convenções
+## Para quem mantém
 
 - Uma pasta por skill, com o mesmo nome do campo `name:` do `SKILL.md`.
-- Skill nova entra em `skills/<categoria>/<nome>/`; categoria nova exige uma linha em `CATEGORIAS` no `scripts/catalogo.mjs`.
-- Depois de qualquer mudança: `node scripts/catalogo.mjs` (regera o catálogo) e `node scripts/catalogo.mjs --check` (valida; sai com erro se algo estiver fora do lugar).
-- Ficam de fora do git: `.venv/`, `node_modules/`, `__pycache__/`, binários `*.exe` (reinstale com `npx skills`), `Skill/` e `.playwright-mcp/`.
+- Skill nova entra em `skills/<categoria>/<nome>/`. Categoria nova exige uma linha em `CATEGORIAS` no `scripts/catalogo.mjs`.
+- Depois de mudar qualquer skill: `node scripts/catalogo.mjs` (regera o catálogo) e `node scripts/catalogo.mjs --check` (valida).
