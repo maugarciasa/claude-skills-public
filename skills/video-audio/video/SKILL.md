@@ -1,6 +1,6 @@
 ---
 name: video
-description: "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
+description: "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion."
 metadata:
   version: 2.4.9
 ---
@@ -117,7 +117,7 @@ Generate original footage from text or image prompts. Use for B-roll, hero visua
 
 ### Model Comparison
 
-Models, clip lengths, and prices change every few months. This table was checked on 2026-11-19; follow each vendor's docs before planning around a limit. For per-model detail, see the ad-creative skill's generative tools reference.
+Models, clip lengths, and prices change every few months. This table was checked on 2026-11-19; follow each vendor's docs before planning around a limit. For per-model detail, see the vendor docs.
 
 | Model | Clip length | Stated strengths | Access |
 |-------|-------------|------------------|--------|
@@ -365,7 +365,4 @@ The agent saves the script, compositions, generated clips, and a rebuild README 
 
 ## Related Skills
 
-- **social**: For video content strategy, hooks, and what to post
-- **ad-creative**: For paid video ad creative and iteration
 - **copywriting**: For video scripts and messaging
-- **marketing-psychology**: For hooks and persuasion in video

@@ -58,7 +58,7 @@ scripts/catalogo.mjs                  valida as skills e gera o catálogo abaixo
 ## Catálogo
 
 <!-- catalogo:inicio -->
-94 skills em 9 categorias.
+88 skills em 8 categorias.
 
 ### Método de trabalho (30)
 
@@ -129,19 +129,6 @@ Interface, design, acessibilidade, React/Next e mobile.
 | [vercel-react-best-practices](skills/frontend/vercel-react-best-practices) | Diretrizes de otimização de desempenho em React e Next.js, da engenharia da Vercel. |
 | [web-design-guidelines](skills/frontend/web-design-guidelines) | Revisa código de interface quanto à conformidade com as diretrizes de interface da web. |
 | [web-quality-audit](skills/frontend/web-quality-audit) | Faz uma auditoria de qualidade web com evidências: desempenho, acessibilidade, SEO, boas práticas e navegação por agentes. |
-
-### Animação de interface (6)
-
-Vocabulário, auditoria e criação de animações de UI.
-
-| Skill | O que faz |
-|---|---|
-| [animate](skills/animacao/animate) | Cria uma animação do zero, decidindo na ordem que define se ela fica boa: se deve animar, para quê, com qual ferramenta e com qual propriedade. |
-| [animate-expo](skills/animacao/animate-expo) | Cria animações em React Native e Expo, decidindo na ordem que define se ficam boas: se deve animar, em qual thread roda e qual propriedade. |
-| [animation-vocabulary](skills/animacao/animation-vocabulary) | Glossário de busca reversa: transforma uma descrição vaga de animação web no termo exato ("o pulo quando o popover abre" vira "Pop in"). |
-| [find-animation-opportunities](skills/animacao/find-animation-opportunities) | Procura, no código ou na UI, lugares que deveriam animar e rejeita o que não deveria. |
-| [improve-animations](skills/animacao/improve-animations) | Avalia o código de animação de um projeto como consultor sênior de movimento e gera uma auditoria priorizada com planos de implementação. |
-| [review-animations](skills/animacao/review-animations) | Revisa código de animação e movimento com o padrão de qualidade da filosofia de Emil Kowalski. |
 
 ### Vídeo e áudio (27)
 
